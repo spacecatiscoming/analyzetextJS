@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Analyze Text App</title>
+  </head>
+  <body class="light-mode">
+    <div id="app">
+      <!-- <i class="fa-solid fa-moon"></i> -->
+      <button type="button" class="color-mode"><i class="fa-solid fa-sun"></i></button>
+      <div class="header">
+        <h1>Analyze your text<br> in real-time.</h1>
+      </div>
+
+
+      <div class="text-area">
+        <textarea name="textarea" id="textarea" placeholder="Start typing here...(or paste your text)"></textarea>
+      </div>
+
+
+      <div class="text-functions">
+        <div class="spaces">
+          <input type="checkbox" name="spaces" id="spaces">
+          <label for="checkbox">Exclude Spaces</label>
+        </div>
+        <div class="limit">
+          <input type="checkbox" name="characterLimit" id="character-limit">
+          <label for="checkbox">Set Character Limit</label>
+        </div>
+      </div>
+
+<!-- Container -->
+      <div class="container">
+
+        <div class="total-character card">
+          <span class="count-characters">00</span>
+          <h3>Total Characters</h3>
+        </div>
+
+        <div class="word-count card">
+          <span class="count-words">00</span>
+          <h3>Word Count</h3>
+        </div>
+
+        <div class="sentence-count card">
+          <span class="count-sentence">00</span>
+          <h3>Sentence Count</h3>
+        </div>
+      </div>
+
+      <!-- END CONTAINER -->
+      <div class="letter-density">
+        <h2>Letter Density</h2>
+        <div id="char-count">
+          <p>No characters found. Start typing to see letter density</p>
+        </div>
+      </div>
+
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  /* background-color: #000; */
+  height: 100vh;
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  display: flex;
+  justify-content: center;
+  transition: background-color .3s, color .3s;
+}
+
+.light-mode {
+  background-color: #fff;
+  color: #000;
+}
+.dark-mode {
+  background-color: #13151B;
+  color: #fff;
+}
+
+.color-mode {
+  background-color: #2B2C34;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 7px;
+  font-size: 1.4rem;
+  color: #fff;
+  border: none;
+}
+
+#app {
+  flex: auto;
+  max-width: 1000px;
+  padding: 50px 20px;
+}
+
+.header h1 {
+  text-align: center;
+  line-height: 70px;
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+
+textarea {
+  width: 100%;
+  height: 150px;
+  background-color: #21222D;
+  color: #fff;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 3px solid #2d2d2e;
+  border-radius: 10px; 
+  font-size: 1.3rem; 
+  /* resize: none; */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+  transition: border-color 0.3s;
+}
+
+textarea::placeholder { 
+   color: #fff;      
+}
+
+
+.text-functions {
+  margin-bottom: 4rem;
+  display: flex;
+}
+
+.spaces, .limit {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.spaces input, .limit input {
+  margin-right: 10px;
+}
+
+.container {
+  display: flex; 
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.card {
+  background-color: #fff;
+  color: #000;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px;
+  flex: 1 1 calc(33.333% - 20px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card span {
+  font-size: 3.7rem;
+  font-weight: bold;
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+
+.total-character {
+  background-color: #D4A1FB;
+}
+
+.word-count {
+  background-color: #FFA100;
+}
+
+.sentence-count {
+  background-color: #FE815A;
+}
+
+.letter-density h2 {
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+}
+
+/* .character {
+  font-size: 1.5rem;
+  border-radius: 10px;
+  background-color: orangered;
+  padding: 10px;
+  color: #fff;
+} */
+
+
+.progress-bar {
+  width: 100%;
+  height: 20px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+.progress-fill {
+  height: 100%;
+  background-color: #4caf50;
+  transition: width 0.3s ease;
+}
